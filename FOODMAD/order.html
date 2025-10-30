@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodieHub - Place Your Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🍴 FoodieHub</div>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#featured">Featured</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="order.html" class="active">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Order Form Section -->
+  <section class="order-form">
+    <h2>Place Your Order</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Delivery Address</label>
+        <textarea id="address" rows="3" placeholder="Enter your address" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="food">Select Food Item</label>
+        <select id="food" required>
+          <option value="">--Choose an item--</option>
+          <option>Cheese Pizza - $12.99</option>
+          <option>Veggie Burger - $9.99</option>
+          <option>Italian Pasta - $10.99</option>
+          <option>Fresh Salad - $7.99</option>
+          <option>Special Sushi - $14.99</option>
+          <option>Chocolate Delight - $6.99</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+      </div>
+
+      <button type="submit" class="btn">Confirm Order</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 FoodieHub. All rights reserved.</p>
+  </footer>
+</body>
+</html>
